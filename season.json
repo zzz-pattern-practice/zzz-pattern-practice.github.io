@@ -1,0 +1,15 @@
+{
+  "assault": {
+    "bosses": [],
+    "ends": "2027-01-01",
+    "next": [
+      "kusarikku",
+      "truvia"
+    ]
+  },
+  "shiyu": {
+    "bosses": [],
+    "ends": "2026-12-25",
+    "next": null
+  }
+}
