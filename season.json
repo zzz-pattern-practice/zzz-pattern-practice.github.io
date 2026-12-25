@@ -1,0 +1,19 @@
+{
+  "assault": {
+    "bosses": [
+      "newborn-chain"
+    ],
+    "ends": "2027-01-01",
+    "next": [
+      "kusarikku",
+      "truvia"
+    ]
+  },
+  "shiyu": {
+    "bosses": [],
+    "ends": "2027-01-08",
+    "next": [
+      "conqueror"
+    ]
+  }
+}
