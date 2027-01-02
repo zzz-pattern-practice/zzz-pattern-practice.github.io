@@ -1,0 +1,21 @@
+{
+  "assault": {
+    "bosses": [
+      "kusarikku",
+      "typhon-destroyer",
+      "truvia",
+      "stagnant-aberrant-integrated"
+    ],
+    "ends": "2027-01-15",
+    "next": null
+  },
+  "shiyu": {
+    "bosses": [
+      "mirage-archer-unit"
+    ],
+    "ends": "2027-01-08",
+    "next": [
+      "conqueror"
+    ]
+  }
+}
